@@ -72,9 +72,7 @@ Gray-coded pointers are used for clock-domain crossing.
 
 Binary-to-Gray conversion:
 
-\[
-G = B \oplus (B >> 1)
-\]
+G = B XOR (B >> 1)
 
 Only one bit changes between successive Gray-code values, reducing the risk of incoherent multi-bit pointer sampling across clock domains.
 
